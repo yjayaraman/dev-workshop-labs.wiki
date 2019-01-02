@@ -1,6 +1,6 @@
 <div class="container">
 			<div style="width:30%;  display: inline-block; vertical-align: middle">
-<img src="/images/rocket.png">
+<img src="http://workshops.cfapps.io/images/rocket.png">
 </div>
 <div style="width:63%; position: relative; display: inline-block; vertical-align: top">
 <div class="h4">
