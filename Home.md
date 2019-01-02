@@ -1,38 +1,4 @@
 
-	<head>
-	<meta name="generator" content="Hugo 0.34" />
-		<meta charset="utf-8">
-		<meta name="viewport" content="width=device-width, initial-scale=1">
-		<link rel="alternate" href="/index.xml" type="application/rss+xml" title="Pivotal Workshops">
-		<link rel="icon" href="/favicon.ico">
-		<title>_index - Pivotal Workshops</title>
-		<link rel="stylesheet" href="/css/highlight.js.min.css">
-		<link rel="stylesheet" href="/css/bootstrap.min.css">
-		<link rel="stylesheet" href="/css/bootstrap-theme.css">
-		<link rel="stylesheet" href="/css/pui-v2.0.0/pivotal-ui.css">
-		<link rel="stylesheet" href="/css/theme.css">
-		<link rel="stylesheet" href="/css/component.css">
-
-<link rel="stylesheet"  href="http://cdnjs.cloudflare.com/ajax/libs/font-awesome/3.1.0/css/font-awesome.min.css">
-		<link rel="stylesheet" href="/css/bootie-docs.css">
-		<script src="http://workshops.cfapps.io/js/modernizr.custom.js"></script>
-
-		
-		<style type="text/css">
-.admonitionblock td.content>.title,.audioblock>.title,.exampleblock>.title,.imageblock>.title,.listingblock>.title,.literalblock>.title,.stemblock>.title,.openblock>.title,.paragraph>.title,.quoteblock>.title,table.tableblock>.title,.verseblock>.title,.videoblock>.title,.dlist>.title,.olist>.title,.ulist>.title,.qlist>.title,.hdlist>.title{text-rendering:optimizeLegibility;text-align:left;font-family:"Noto Serif","DejaVu Serif",serif;font-size:1rem;font-style:italic}
-table.tableblock>caption.title{white-space:nowrap;overflow:visible;max-width:0}
-.paragraph.lead>p,#preamble>.sectionbody>.paragraph:first-of-type p{color:rgba(0,0,0,.85)}
-table.tableblock #preamble>.sectionbody>.paragraph:first-of-type p{font-size:inherit}
-.admonitionblock>table{border-collapse:separate;border:0;background:none;width:100%}
-.admonitionblock>table td.icon{text-align:center;width:80px}
-.admonitionblock>table td.icon img{max-width:none}
-.admonitionblock>table td.icon .title{font-weight:bold;font-family:"Open Sans","DejaVu Sans",sans-serif;text-transform:uppercase}
-.admonitionblock>table td.content{padding-left:1.125em;padding-right:1.25em;border-left:1px solid #ddddd8;color:rgba(0,0,0,.6)}
-.admonitionblock>table td.content>:last-child>:last-child{margin-bottom:0}
-		</style>
-	</head>
-
-<body role="document">
 	
 	
 	<nav class="navbar navbar-inverse navbar-fixed-top  ">
@@ -586,6 +552,6 @@ The Pivotal’s hands on workshops will introduce you to key concepts in modern 
 				Grid.init();
 			});
 		</script>
-</body>
+
 
 
