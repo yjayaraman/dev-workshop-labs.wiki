@@ -1,10 +1,4 @@
 
-
-<!DOCTYPE html>
-
-
-
-<html lang="en">
 	<head>
 	<meta name="generator" content="Hugo 0.34" />
 		<meta charset="utf-8">
@@ -593,5 +587,5 @@ The Pivotal’s hands on workshops will introduce you to key concepts in modern 
 			});
 		</script>
 </body>
-</html>
+
 
