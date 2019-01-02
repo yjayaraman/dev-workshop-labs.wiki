@@ -1,5 +1,5 @@
 <div style="width:30%;  display: inline-block; vertical-align: middle">
-<img src="../../workshop/static/images/rocket.png">
+<img src="../tree/master/workshop/static/images/rocket.png">
 </div>
 <div style="width:63%; position: relative; display: inline-block; vertical-align: top">
 <div class="h4">
